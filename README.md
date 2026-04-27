@@ -1,0 +1,1 @@
+- I built a demand prediction model. I extracted time-based features, applied cyclic encoding, and trained a Random Forest regressor to predict ride demand based on zone and time.
